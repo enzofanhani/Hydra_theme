@@ -1,0 +1,122 @@
+/* ===== BOTÕES (ROXO ANIME GLITCH) ===== */
+button {
+  background: linear-gradient(
+    135deg,
+    rgba(120, 0, 255, 0.35),
+    rgba(255, 0, 180, 0.25)
+  ) !important;
+
+  color: #ffffff !important;
+  border-radius: 12px !important;
+
+  border: 1px solid rgba(180, 0, 255, 0.5) !important;
+
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+
+  box-shadow:
+    0 0 8px rgba(140, 0, 255, 0.4),
+    0 0 16px rgba(255, 0, 200, 0.2);
+
+  position: relative;
+  overflow: hidden;
+
+  transition: 0.2s;
+}
+
+/* ===== EFEITO SCANLINE (LINHAS) ===== */
+button::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(255,255,255,0.04) 0px,
+    rgba(255,255,255,0.04) 1px,
+    transparent 2px,
+    transparent 4px
+  );
+
+  pointer-events: none;
+}
+
+/* ===== HOVER ===== */
+button:hover {
+  background: linear-gradient(
+    135deg,
+    rgba(150, 0, 255, 0.5),
+    rgba(255, 0, 200, 0.4)
+  ) !important;
+
+  box-shadow:
+    0 0 12px rgba(180, 0, 255, 0.6),
+    0 0 24px rgba(255, 0, 200, 0.4);
+
+  transform: scale(1.04);
+}
+
+/* ===== CLICK ===== */
+button:active {
+  transform: scale(0.96);
+  background: rgba(90, 0, 150, 0.5) !important;
+}
+/* ===== BACKGROUND GLOBAL (ROXO + MAGENTA SUAVE) ===== */
+body {
+  background: radial-gradient(
+      circle at 20% 30%,
+      rgba(255, 0, 180, 0.08),
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at 80% 70%,
+      rgba(120, 0, 255, 0.08),
+      transparent 40%
+    ),
+    #000000 !important;
+}
+
+/* ===== SIDEBAR / MENU COM LEVE TINTA ===== */
+.sidebar, .menu, .nav {
+  background: linear-gradient(
+    180deg,
+    rgba(120, 0, 255, 0.08),
+    rgba(255, 0, 180, 0.05)
+  ) !important;
+}
+
+/* ===== CARDS COM GLASS COLORIDO ===== */
+.card, .container, .box {
+  background: linear-gradient(
+    135deg,
+    rgba(120, 0, 255, 0.06),
+    rgba(255, 0, 180, 0.04)
+  ) !important;
+
+  border: 1px solid rgba(150, 0, 255, 0.15) !important;
+  backdrop-filter: blur(6px);
+}
+
+/* ===== HOVER NOS CARDS ===== */
+.card:hover {
+  background: linear-gradient(
+    135deg,
+    rgba(140, 0, 255, 0.12),
+    rgba(255, 0, 200, 0.08)
+  ) !important;
+}
+
+/* ===== INPUTS COM LEVE COR ===== */
+input, textarea {
+  background: rgba(120, 0, 255, 0.05) !important;
+  border: 1px solid rgba(150, 0, 255, 0.2) !important;
+}
+
+/* ===== SCROLLBAR COM VIBE MAGENTA ===== */
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    180deg,
+    rgba(120, 0, 255, 0.4),
+    rgba(255, 0, 180, 0.4)
+  );
+}
